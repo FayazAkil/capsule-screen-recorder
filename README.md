@@ -8,6 +8,7 @@
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.0-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white">
   <img alt="Version" src="https://img.shields.io/badge/version-1.2-18181b?style=for-the-badge">
   <img alt="APK size" src="https://img.shields.io/badge/APK-19%20MB-18181b?style=for-the-badge">
+  <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-3ddc84?style=for-the-badge">
 </p>
 
 <p align="center">
@@ -153,4 +154,4 @@ assets/banner.svg          this README's banner
 
 ## License
 
-All rights reserved. The source is public so you can read, learn from, and report bugs. Contact the author before reusing it in your own app or store listing.
+MIT. You can use, change, share, and sell this code — just keep the copyright notice. See [LICENSE](LICENSE) for the full text.
