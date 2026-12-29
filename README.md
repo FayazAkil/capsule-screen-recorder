@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://capsule-screen-recorder-4n7rvc.freebuff.site"><img alt="Website" src="https://img.shields.io/badge/website-live-ff453a?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://screencapsule.netlify.app"><img alt="Website" src="https://img.shields.io/badge/website-live-ff453a?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <img alt="Android 10+" src="https://img.shields.io/badge/Android-10%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white">
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.0-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white">
   <img alt="Version" src="https://img.shields.io/badge/version-1.2-18181b?style=for-the-badge">
@@ -91,7 +91,7 @@ Record at 1080p / 30 fps  →  Trim start & end  →  Crop frame  →  Save copy
 
 ## Install
 
-**Easiest:** open the live site and tap **Download APK** → https://capsule-screen-recorder-4n7rvc.freebuff.site
+**Easiest:** open the live site and tap **Download APK** → https://screencapsule.netlify.app
 
 Then:
 1. Open the downloaded file. Allow "Install unknown apps" if Android asks.
