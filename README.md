@@ -22,8 +22,8 @@
 Most phones either ship without a screen recorder or bundle one inside a 300 MB app full of things you never asked for. Capsule does one job and gets out of the way:
 
 - **Grab it, tap, done.** A tiny floating capsule sits on top of your apps.
-- **It stays small.** 19 MB download, about 20 MB of RAM, no background junk.
-- **Your videos stay yours.** Files land in your Gallery, not in some cloud.
+- **It stays small.** 19 MB download, no ads, no account, no background junk.
+- **Your videos stay yours.** Files land in your Gallery, not in some cloud. The app has no internet permission, so it cannot send them anywhere.
 
 ---
 
@@ -31,11 +31,11 @@ Most phones either ship without a screen recorder or bundle one inside a 300 MB 
 
 | | Feature | What it means for you |
 |---|---|---|
-| 🫧 | **Floating capsule** | A draggable pill with a live timer, pause/resume, and stop. It stays above every app, so you never leave what you record. |
+| 🫧 | **Floating capsule** | A draggable pill with a live timer and a stop button. It stays above every app, so you never leave what you record. |
 | 🎙️ | **Pick your sound** | System audio, microphone, both mixed together, or mute. Choose per recording. |
 | ✂️ | **Trim & crop** | Cut the boring start and end. Crop to 16:9, 9:16, 1:1, or 4:3 presets — or drag the free **manual crop frame** to any frame you want. |
 | ▶️ | **Real playback controls** | Play/pause button, a draggable progress bar, and a live `mm:ss / mm:ss` clock — right under the video, on screen. |
-| 📉 | **Low storage footprint** | H.264 or H.265 (HEVC) at 30 fps. Three quality levels: about 20 / 31 / 61 MB per minute at 1080p. |
+| 📉 | **Low storage footprint** | Record at 1080p or 720p, 30 fps. Pick H.264 or H.265 (HEVC), and Low / Medium / High quality: about 20 / 31 / 61 MB per minute at 1080p. |
 | 🗂️ | **Built-in library** | See every recording, its duration and size. Tap to edit, share, or delete. |
 | 🧹 | **Delete original after save** | Optional switch frees the space as soon as your edited copy is safe. |
 
@@ -49,7 +49,7 @@ Most phones either ship without a screen recorder or bundle one inside a 300 MB 
 | Typical mobile game | 500+ MB |
 | **Capsule** | **19 MB** |
 
-One page of code, one job, zero bloat.
+One small app, one job, zero bloat.
 
 ---
 
@@ -85,7 +85,7 @@ Record at 1080p / 30 fps  →  Trim start & end  →  Crop frame  →  Save copy
 - **Audio** — `AudioRecord` + `AudioPlaybackCapture` (system) and mic mixed to stereo 48 kHz AAC at 128 kbps.
 - **Editing** — Media3 `Transformer` with clip ranges, normalized crop coordinates, and H.264 re-encode for maximum compatibility.
 - **Capsule** — a foreground-service overlay window with its own timer, pause, and stop controls.
-- **No native libraries, no trackers, no network calls.** The APK has no architecture-specific code, so it runs on every compatible phone.
+- **No native libraries, no trackers, no internet permission.** The APK has no architecture-specific code, so it runs on every compatible phone.
 
 ---
 
