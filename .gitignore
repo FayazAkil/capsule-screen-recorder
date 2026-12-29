@@ -1,0 +1,26 @@
+# Android / Gradle
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Build output and downloads
+/dist/
+/netlify-dist/
+*.apk
+*.zip
+
+# Local hosting helpers
+/SITE_ID.txt
+/freebuff-site.json
+/netlify.toml
+
+# Old draft landing page (kept out; the real site is in site/index.html)
+/index.html
